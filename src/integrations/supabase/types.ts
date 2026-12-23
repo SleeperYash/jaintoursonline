@@ -27,6 +27,7 @@ export type Database = {
           text: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date_label?: string | null
@@ -70,6 +71,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -117,6 +119,7 @@ export type Database = {
           updated_at: string
           uploaded_by: string | null
         }
+        ComputedFields: never
         Insert: {
           content_type?: string | null
           created_at?: string
@@ -158,6 +161,7 @@ export type Database = {
           travel_dates: string | null
           travellers: string | null
         }
+        ComputedFields: never
         Insert: {
           budget_per_person?: string | null
           created_at?: string
@@ -195,6 +199,7 @@ export type Database = {
           id: string
           image_url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           destination_slug: string
@@ -231,6 +236,7 @@ export type Database = {
           uploaded_by: string | null
           visa_information: string | null
         }
+        ComputedFields: never
         Insert: {
           ai_processed?: boolean
           created_at?: string
@@ -286,6 +292,7 @@ export type Database = {
           position: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           alt_text?: string
           created_at?: string
@@ -326,6 +333,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           day_number: number
@@ -362,6 +370,7 @@ export type Database = {
           itinerary_id: string
           position: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           exclusion_text: string
@@ -397,6 +406,7 @@ export type Database = {
           position: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           city?: string
           created_at?: string
@@ -435,6 +445,7 @@ export type Database = {
           itinerary_id: string
           position: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -465,6 +476,7 @@ export type Database = {
           stamp_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           image_path?: string | null
           stamp_key: string
@@ -484,6 +496,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
