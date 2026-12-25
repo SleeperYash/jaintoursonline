@@ -17,9 +17,9 @@ import TravelAgencyLd from "@/components/site/schema/TravelAgencyLd";
 const Index = () => {
   useSeo({
     title:
-      "Jain Tours & Travels | Trusted Travel Agency in Mumbai | International & Domestic Tour Packages | Visa Services",
+      "Jain Tours & Travels | Trusted Travel Agency in Mumbai",
     description:
-      "Jain Tours & Travels is a trusted travel agency in Mumbai with 30+ years of experience. We offer international & domestic tour packages, visa services, air tickets, hotels, cruises and customized holidays with personalized service.",
+      "Jain Tours & Travels is a trusted travel agency in Mumbai with 30+ years of experience. We offer international & domestic tour packages.",
     canonicalPath: "/",
     keywords: ALL_KEYWORDS,
   });

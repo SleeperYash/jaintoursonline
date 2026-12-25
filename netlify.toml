@@ -2,10 +2,12 @@
   command = "npm run build"
   publish = "dist"
 
+# Canonical host and legacy homepage path must be handled before the SPA fallback.
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  from = "/Home"
+  to = "/"
+  status = 301
+  force = true
 
 # Canonical host: www -> apex (single hop, no chains)
 [[redirects]]
@@ -13,6 +15,11 @@
   to = "https://jaintoursonline.com/:splat"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
 
 # Block indexing of Netlify deploy previews / branch deploys
 [[headers]]
