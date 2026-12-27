@@ -7,7 +7,7 @@ import JsonLd from "@/components/site/JsonLd";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { findDestination } from "@/data/destinations";
 import { BLOG_POSTS } from "@/data/blogPosts";
-import { useSeo } from "@/hooks/useSeo";
+import { SITE_ORIGIN, useSeo } from "@/hooks/useSeo";
 import { useDestinationImages } from "@/hooks/useDestinationImages";
 import { useHiddenDefaultImages } from "@/hooks/useHiddenDefaultImages";
 import { adminPublicUrl } from "@/hooks/useAdminAuth";
@@ -107,14 +107,14 @@ const DestinationDetail = () => {
           provider: {
             "@type": "TravelAgency",
             name: "Jain Tours & Travels",
-            url: "https://travelstest.lovable.app",
+            url: SITE_ORIGIN,
           },
           offers: {
             "@type": "Offer",
             price: startingPrice,
             priceCurrency: "INR",
             availability: "https://schema.org/InStock",
-            url: `https://travelstest.lovable.app/destinations/${slug}`,
+            url: `${SITE_ORIGIN}/destinations/${slug}`,
           },
         }}
       />

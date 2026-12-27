@@ -8,7 +8,7 @@ import { findDestination } from "@/data/destinations";
 import { useDestinationImages } from "@/hooks/useDestinationImages";
 import { useHiddenDefaultImages } from "@/hooks/useHiddenDefaultImages";
 import { adminPublicUrl } from "@/hooks/useAdminAuth";
-import { useSeo } from "@/hooks/useSeo";
+import { SITE_ORIGIN, useSeo } from "@/hooks/useSeo";
 import { slugify } from "@/lib/slug";
 import { ChevronLeft, Loader2 } from "lucide-react";
 import { Input } from "@/components/ui/input";
@@ -209,7 +209,7 @@ const ItineraryDetailPage = () => {
             provider: {
               "@type": "TravelAgency",
               name: "Jain Tours & Travels",
-              url: "https://travelstest.lovable.app",
+              url: SITE_ORIGIN,
             },
             offers: item.starting_price
               ? {
@@ -217,7 +217,7 @@ const ItineraryDetailPage = () => {
                   price: item.starting_price,
                   priceCurrency: "INR",
                   availability: "https://schema.org/InStock",
-                  url: `https://travelstest.lovable.app/destinations/${slug}/${itinerarySlug}`,
+                  url: `${SITE_ORIGIN}/destinations/${slug}/${itinerarySlug}`,
                 }
               : undefined,
           }}

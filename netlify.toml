@@ -9,6 +9,12 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/Home/*"
+  to = "/"
+  status = 301
+  force = true
+
 # Canonical host: www -> apex (single hop, no chains)
 [[redirects]]
   from = "https://www.jaintoursonline.com/*"

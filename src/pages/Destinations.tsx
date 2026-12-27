@@ -5,7 +5,7 @@ import PageHero from "@/components/site/PageHero";
 import InquiryBand from "@/components/site/InquiryBand";
 import JsonLd from "@/components/site/JsonLd";
 import { domesticDestinations, internationalDestinations, type Destination } from "@/data/destinations";
-import { useSeo } from "@/hooks/useSeo";
+import { SITE_ORIGIN, useSeo } from "@/hooks/useSeo";
 import { useReveal } from "@/hooks/useReveal";
 import { useDestinationCovers } from "@/hooks/useDestinationCovers";
 import { Link } from "react-router-dom";
@@ -97,7 +97,7 @@ const Destinations = () => {
           itemListElement: [...domesticDestinations, ...internationalDestinations].map((dest, i) => ({
             "@type": "ListItem",
             position: i + 1,
-            url: `https://travelstest.lovable.app/destinations/${dest.slug}`,
+            url: `${SITE_ORIGIN}/destinations/${dest.slug}`,
             name: dest.name,
           })),
         }}

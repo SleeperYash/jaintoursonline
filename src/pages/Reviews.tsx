@@ -4,7 +4,7 @@ import InquiryBand from "@/components/site/InquiryBand";
 import JsonLd from "@/components/site/JsonLd";
 import { reviews, ratingDistribution } from "@/data/reviews";
 import { BRAND } from "@/lib/brand";
-import { useSeo } from "@/hooks/useSeo";
+import { SITE_ORIGIN, useSeo } from "@/hooks/useSeo";
 import { useReveal } from "@/hooks/useReveal";
 import { useClientReviews, type DisplayReview } from "@/hooks/useClientReviews";
 import { Star, ExternalLink, Quote } from "lucide-react";
@@ -35,7 +35,7 @@ const Reviews = () => {
           "@context": "https://schema.org",
           "@type": "TravelAgency",
           name: "Jain Tours & Travels",
-          url: "https://travelstest.lovable.app/reviews",
+          url: `${SITE_ORIGIN}/reviews`,
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: BRAND.rating,
